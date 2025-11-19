@@ -1,0 +1,40 @@
+body {
+    font-family: 'Trebuchet MS', sans-serif;
+    background-color: #f0efe7;
+    text-align: center;
+    padding: 40px;
+}
+
+img {
+    width: 60%;
+    max-width: 400px;
+    border-radius: 10px;
+    margin: 20px auto;
+    display: block;
+}
+
+h1 {
+    color: #3e4e2b;
+}
+
+a {
+    display: inline-block;
+    margin: 10px;
+    padding: 10px 20px;
+    background-color: #c0a050;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+a:hover {
+    background-color: #9a7d30;
+}
+
+p {
+    max-width: 600px;
+    margin: 0 auto 20px auto;
+    line-height: 1.5;
+    color: aqua;
+}
